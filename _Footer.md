@@ -1,1 +1,1 @@
-Custom footer
+This document is valid for the latest version of the app and firmware.
