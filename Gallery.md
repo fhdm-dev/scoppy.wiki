@@ -25,3 +25,7 @@ Part way through a single capture.
 ![](https://github.com/fhdm-dev/scoppy/raw/main/images/scoppy-v2-top-timebase-control.jpg)
 Alternative method of adjusting the horizontal TIME/DIV. Tap the top timebase setting (8ms/div in this case) to show this popup.
 
+![](https://github.com/fhdm-dev/scoppy/raw/main/images/taba-scoppy-v2.jpg)
+Scoppy on a bigger screen.
+
+
