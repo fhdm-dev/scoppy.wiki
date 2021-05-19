@@ -33,7 +33,3 @@ If the test signal from step 2 (above) is still connected to GPIO 26 or 27 then 
 ## Using the app
 See [Using the App](https://github.com/fhdm-dev/scoppy/wiki/Using-the-App)
 
-## Measuring different voltage ranges (optional)
-To measure different voltage ranges (eg. -5V to +5V or 0V to 0.1V etc) you will need to add additional circuitry between the probes and the ADC of the Pico to attenuate/amplify the signal and/or provide an appropriate voltage offset (more information and examples will be provided in the near future).
-
-If you decide to add an analog frontend, the Scoppy app needs to be configured so that it will display the correct voltage. You do this by tapping on the Channel badge at the bottom of the screen, tap Settings and then Voltage ranges. Repeat this for each channel. Support for multiple voltage ranges is coming soon.
