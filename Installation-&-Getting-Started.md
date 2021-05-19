@@ -16,6 +16,14 @@ Once you open the app and a connection is established between the Pico and the S
 ### 2. Connect the test signal
 A 1kHz test signal is generated on GPIO 16. The inputs for Channel 1 & 2 are GPIOs 26 and 27 respectively. So to view the test signal on Channel 1 of the scope connect GPIO 16 directly to GPIO 26. Hopefully you'll now see some sort of waveform in the app. The horizontal scale will probably be wrong so adjust this using the 'Horizontal' + and - buttons. See [Using the App](https://github.com/fhdm-dev/scoppy/wiki/Using-the-App) for more details.
 
+
+![](https://github.com/fhdm-dev/scoppy/blob/main/images/phone-scoppy-v2-test-signal-1.jpg?raw=true)
+Test signal from GPIO 16 connected to GPIO 26. Horizontal time/div needs adjusting.
+
+
+
+
+
 ### 3. Connect a real signal source
 
 You are now ready to measure signals between 0V and 3.3V from a real signal source. Of course the signal voltage should be within the allowed range of the ADC pins of the RP2040. See section 5.2.3 of the RP2040 Datasheet for more information.
