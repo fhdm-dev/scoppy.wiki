@@ -7,3 +7,5 @@ Scoppy - Pico/Android Oscilloscope
 [Using the app](https://github.com/fhdm-dev/scoppy/wiki/Using-the-App)
 
 [Pico GPIOs](https://github.com/fhdm-dev/scoppy/wiki/GPIOs)
+
+[Gallery](https://github.com/fhdm-dev/scoppy/wiki/Gallery)
