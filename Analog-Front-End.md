@@ -17,5 +17,4 @@ If you decide to add an analog front-end, the Scoppy app needs to be configured 
 | HIGH | LOW | 2 |
 | HIGH | HIGH | 3 |
 
-Examples coming soon!
-
+[Example analog front ends](https://github.com/fhdm-dev/scoppy/wiki/Analog-Front-End-Examples)
