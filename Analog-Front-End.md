@@ -1,3 +1,6 @@
+### Examples
+[Some analog front end designs](https://github.com/fhdm-dev/scoppy/wiki/Analog-Front-End-Examples)
+
 ### Measuring different voltage ranges
 To measure different voltage ranges (eg. -5V to +5V or 0V to 0.1V etc) than the default (0-3.3V) you will need to add additional circuitry in front of the Pico to attenuate/amplify the signal and/or provide an appropriate voltage offset so that the voltage at the ADC pins of the Pico is between 0 and VREF (by default VREF is 3.3V).
 
@@ -16,5 +19,3 @@ If you decide to add an analog front-end, the Scoppy app needs to be configured 
 | LOW | HIGH | 1 |
 | HIGH | LOW | 2 |
 | HIGH | HIGH | 3 |
-
-[Example analog front ends](https://github.com/fhdm-dev/scoppy/wiki/Analog-Front-End-Examples)
