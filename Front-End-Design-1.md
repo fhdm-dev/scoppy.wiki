@@ -10,6 +10,7 @@ The op-amp used for this design is the LM358. I chose this because it is super c
 
 ### Schematic
 
+![Schematic](https://github.com/fhdm-dev/scoppy/raw/main/images/frontend1/lm358-summing-single-range-unity-gain-5v8-1.png)
 
 ### Discussion
 First we need to select values for the input resistors Rin1 and Rin2 so that the correct gain is applied to the input signal.
@@ -33,6 +34,8 @@ The 2nd of the LM358 op-amps will be used to help generate Vref. A resistor divi
 ### Construction
 Assemble the circuit as per the schematic but don’t connect it to the ADC or 5V supply of your Pico yet.
 
+![Assembled on Breadboard](https://github.com/fhdm-dev/scoppy/raw/main/images/frontend1/bb1.png)
+
 (Optional smoke test).
 At this point I like to do a sanity check without a Pico connected at all. For this you’ll need a 5V supply (eg. a wall wart).
 Connect the V+ pin of the LM358 to 5V and V- to GND of the supply. 
@@ -42,11 +45,10 @@ Now to measure some input voltages. Connect a voltage source (between -5.8V and 
 Now we’re ready to connect the Pico. Connect the VSys pin of the Pico to V+ of the op-amp. Connect GND to the V- pin. Connect the output of the op-amp to the first ADC pin of the Pico (GPIO 26). Now plug your OTG (on-the-go) cable/adapter into your Android device. Connect the other end to the Pico using a standard USB cable (USB-A to USB Micro). The LED on the Pico should light up and then start blinking about once per second.
 
 ### Configure the voltage range in the Scoppy app
-Open the Scoppy app and Android should ask your permission to connect to the Pico (you might have to tap the Run button). Now connect the two Vin inputs of the frontend to a voltage source somewhere between -5.8V and 5.8V. You should see a horizontal trace on the screen. You’ll notice that the trace is at the wrong voltage. E.g. An input voltage of 0V will be displayed at 1.65V instead of 0V. This is because the Scoppy app thinks the input voltage range is still 0V to 3.3V rather than our -5.8V to +5.8V. To fix this, tap the Ch 1 badge at the bottom of the screen. A menu should be displayed. Tap Settings and then Voltage Ranges. Change the first range so that the min is -5.8V and max is 5.8V. Tap OK and Scoppy should now show the trace at approximately the correct voltage level.
+Open the Scoppy app and Android should ask your permission to connect to the Pico (you might have to tap the Run button). 
+Now connect the two Vin inputs of the frontend to a voltage source somewhere between -5.8V and 5.8V. You should see a horizontal trace on the screen. You’ll notice that the trace is at the wrong voltage. E.g. An input voltage of 0V will be displayed at 1.65V instead of 0V. This is because the Scoppy app thinks the input voltage range is still 0V to 3.3V rather than our -5.8V to +5.8V. To fix this, tap the Ch 1 badge at the bottom of the screen. A menu should be displayed. Tap Settings and then Voltage Ranges. Change the first range so that the min is -5.8V and max is 5.8V. Tap OK and Scoppy should now show the trace at approximately the correct voltage level.
 
-### Possible improvements.
-Use a voltage reference to generate the Vref.  
-Add over/under voltage protection.
+![Changing the voltage range setting](https://github.com/fhdm-dev/scoppy/raw/main/images/frontend1/voltage-range.png)
 
 
 
