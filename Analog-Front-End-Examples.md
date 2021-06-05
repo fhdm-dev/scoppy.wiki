@@ -7,5 +7,6 @@ Even low voltages have the potential to damage equipment so I suggest you don't 
 
 For each design an indicative cost of the components is given. This doesn't include the cost of the Pico, Android device, prototyping supplies or shipping costs. Prices are based on the prevailing prices at Digikey and Mouser
 
-[Design 1](https://github.com/fhdm-dev/scoppy/wiki/front-end-design-1)
-Single-channel, single voltage-range (sensitivity)
+[Design 1](https://github.com/fhdm-dev/scoppy/wiki/front-end-design-1)  
+Single-channel, single voltage-range (sensitivity)  
+Cost: less than $2
