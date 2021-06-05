@@ -1,8 +1,8 @@
-This page lists some examples of analog front end designs that you might find useful.
+This page lists some examples of analog front end designs that you might find useful. As much as possible the designs will adhere to the Scoppy ethos of keeping the price as low as possible.
 
-Please note that these designs are definitely NOT appropriate for measuring high voltages. If you choose to use any of these designs you are doing so at your own risk. The author cannot be held responsible for any damage caused by the use of these designs.
+> Please note that these designs are definitely NOT appropriate for measuring high voltages. If you choose to use any of these designs you are doing so at your own risk. The author cannot be held responsible for any damage caused by the use of these designs.
 
-A note for novices. 
+> A note for novices. 
 Even low voltages have the potential to damage equipment so I suggest you don't use Scoppy with expensive Android devices or in fact any device you can't afford blow up!
 
 For each design an indicative cost of the components is given. This doesn't include the cost of the Pico, Android device, prototyping supplies or shipping costs. Prices are based on the prevailing prices at Digikey and Mouser
