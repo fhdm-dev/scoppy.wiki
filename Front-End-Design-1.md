@@ -1,3 +1,7 @@
+> Note. I am just an electronics hobbyist so I can't give any guarantees as to the accuracy of the information given below. If you have suggestions for improvements or would like to share your own designs for a Scoppy analog front help please head to the [Scoppy forum](https://github.com/fhdm-dev/scoppy/discussions).
+ 
+    
+
 To keep things simple for this first front end design, we’ll support a single input voltage range of approximately -6V to +6V.
 
 By ‘input voltage range’ I mean that applying the minimum voltage in the range (eg. -6V) to the input of the frontend will result in a voltage of 0V at the ADC pin of the Pico. Applying the maximum voltage in the range (eg. 6V) will result in a voltage of 3.3V at the ADC pin of the Pico.
@@ -50,6 +54,7 @@ Now connect the two Vin inputs of the frontend to a voltage source somewhere bet
 
 ![Changing the voltage range setting](https://github.com/fhdm-dev/scoppy/raw/main/images/frontend1/voltage-range.png)
 
+The above procedure for determining the resistor values should work for any voltage range with a magnitude of more than 3.3V. For anything smaller than that we'll need to modify the design so that the incoming signal is amplified.
 
 
 
