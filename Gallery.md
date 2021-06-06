@@ -28,4 +28,15 @@ Alternative method of adjusting the horizontal TIME/DIV. Tap the top timebase se
 ![](https://github.com/fhdm-dev/scoppy/raw/main/images/taba-scoppy-v2.jpg)
 Scoppy on a bigger screen.
 
+![](https://github.com/fhdm-dev/scoppy/raw/main/images/nokia-1.jpg)
+Playing with a 555 timer circuit
+
+![](https://github.com/fhdm-dev/scoppy/raw/main/images/nokia-2.jpg)
+More 555 timer fun
+
+![](https://github.com/fhdm-dev/scoppy/raw/main/images/taba-1.jpg)
+Square wave from AD9833 DDS signal generator
+
+
+
 
