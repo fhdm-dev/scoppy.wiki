@@ -5,4 +5,6 @@
 * [Pico GPIOs](https://github.com/fhdm-dev/scoppy/wiki/GPIOs)  
 * [Analog Front-End](https://github.com/fhdm-dev/scoppy/wiki/Analog-Front-End)   
   * [Front-end designs](https://github.com/fhdm-dev/scoppy/wiki/Analog-Front-End-Examples)   
+    * [Design 1](https://github.com/fhdm-dev/scoppy/wiki/front-end-design-1)    
+    * [Design 2](https://github.com/fhdm-dev/scoppy/wiki/front-end-design-2)    
 * [Gallery](https://github.com/fhdm-dev/scoppy/wiki/Gallery)
