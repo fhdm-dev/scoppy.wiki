@@ -21,13 +21,18 @@ To generate the required Vref of 1.65V we can just use a voltage divider between
 
 Assemble the circuit as per the schematic and breadboard image below.
 
-![Schematic](https://github.com/fhdm-dev/scoppy/raw/main/images/frontend2/bb.png)
+![Breadboard](https://github.com/fhdm-dev/scoppy/raw/main/images/frontend2/bb.png)
 
 ### Calibration
 
 Once you’ve assembled the circuit make sure you haven’t done anything stupid like shorting Vsys to GND (when I did that it resulted in the insulation on the jumper wire melting but luckily no damage to the Pico or my phone. Now I use a low current resettable fuse between the Pico breadboard power rail).
 
-Go to the voltage range settings in the app (Tap the channel badge at the bottom of the screen to bring up the channel menu and then tap Settings and Voltage Range(s)) and enter -1 and 1 for the Min and Max voltages for the default range.
+Go to the voltage range settings in the app (to get there tap the channel badge at the bottom of the screen to bring up the channel menu and then tap Settings and Voltage Range(s)) and enter -1 and 1 for the Min and Max voltages respectively (for the default range).
 
-The chances are the the voltage displayed in app won't be exactly the same as the voltage applied to Vin. To fix this, follow the instructions for (vertical calibration)[https://github.com/fhdm-dev/scoppy/wiki/Vertical-Calibration].
+Chances are that the voltage displayed in app won't be exactly the same as the voltage applied to Vin. This is because of a combination of factors including:
+* we didn't use resistors that would give us a gain of exactly 1.65
+* the actual values of the resistors are probably not exactly the same as the nominal value
+* the input voltage offset of the op-amp
+
+To fix this, follow the instructions for [vertical calibration](https://github.com/fhdm-dev/scoppy/wiki/Vertical-Calibration).
 
