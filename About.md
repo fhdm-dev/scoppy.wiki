@@ -4,6 +4,8 @@ It is of course not intended to replace a proper desktop ‘scope or even a chea
 
 To remove the 0-3.3V limitation (and do whatever signal conditioning magic takes your fancy) you’ll need to add an analog front end. This can be as simple as a voltage divider or as complex as you want it to be. The Wiki contains some examples of simple (naive?) AFE designs and everyone is encouraged to share their front end designs and ideas with other Scoppiers. Just head to the [forum](https://github.com/fhdm-dev/scoppy/discussions).
 
+To enable the 2nd channel, a small in-purchase is required. The one-channel version of the app is completely free and all functionality is available without restriction.
+
 ### Why use Scoppy?
 
 Given that there are plenty of microcontroller based Oscilloscope projects that have been published you might wonder why or if Scoppy is any different. I think there are a few things that set it apart from the others:   
@@ -30,9 +32,8 @@ I have some Android app development experience and so the obvious solution was t
 
 It was about then that I realised there is a gap in the market that maybe I could fill. A super cheap oscilloscope for novice electronics hobbyists (with admittedly super low specifications).
 
-So now I just needed to decide on a development board. The blue pill would have been great (it’s cheap and the STM32 MCU on board has a fast enough ADC for my needs) but the reports of fakes put me off that idea. So I started working on the app while I procrastinated about which development board to use. It goes without saying that the app took way longer to develop than I thought it would (don’t all software projects?) and 
-it would have been much more sensible to just buy another DSO138 - but where’s the fun in that?
+So now I just needed to decide on a development board. The blue pill would have been great (it’s cheap and the STM32 MCU on board has a fast enough ADC for my needs) but the reports of fakes put me off that idea. So I started working on the app while I procrastinated about which development board to use. It goes without saying that the app took way longer to develop than I thought it would (don’t all software projects?) and it would have been much more sensible for me to just buy another DSO138 - but where’s the fun in that?
 
-The Raspberry Pi Pico was announced and it seemed to have everything I needed, a (just) fast enough ADC, lots of RAM, USB interface and most important of all it’s cheap. The DMA chaining feature was icing on the cake and meant the sample data could be efficiently transferred to the circular buffer while the firmware is doing other things like looking for trigger points and sending data over USB to the app. The firmware doesn’t use PIO, the extra core or those intriguing interpolators so there’s still plenty of room for improvement.
+The Raspberry Pi Pico was announced and it seemed to have everything I needed, a (just) fast enough ADC at 500kS/s, lots of RAM, USB interface and most important of all it’s cheap. The DMA chaining feature was icing on the cake and meant the sample data could be efficiently transferred to the circular buffer while the firmware is doing other things like looking for trigger points and sending data over USB to the app. The firmware doesn’t use PIO, the extra core or those intriguing interpolators so there’s still plenty of room for new features and improvements.
 
 That’s it. Now someone just has to use it.
