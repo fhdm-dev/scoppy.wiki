@@ -1,4 +1,4 @@
-> Note. I am just an electronics hobbyist so I can't give any guarantees as to the accuracy of the information given below. If you have suggestions for improvements or would like to share your own designs for a Scoppy analog front end then please head to the [Scoppy forum](https://github.com/fhdm-dev/scoppy/discussions).
+> Note. I am just a novice electronics hobbyist so I can't give any guarantees as to the accuracy of the information given below. If you have suggestions for improvements or would like to share your own designs for a Scoppy analog front end then please head to the [Scoppy forum](https://github.com/fhdm-dev/scoppy/discussions).
  
     
 
