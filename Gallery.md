@@ -35,8 +35,9 @@ Playing with a 555 timer circuit
 More 555 timer fun
 
 ![](https://github.com/fhdm-dev/scoppy/raw/main/images/taba-1.jpg)
-Square wave from AD9833 DDS signal generator
-
+Square wave from AD9833 DDS signal generator   
+   
+[More Photos - Gallery 2](https://github.com/fhdm-dev/scoppy/wiki/Gallery-2)
 
 
 
