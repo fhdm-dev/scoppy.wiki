@@ -13,6 +13,8 @@ For this design we won’t be too precise when choosing the resistor values, let
 
 To generate the required Vref of 1.65V we can just use a voltage divider between 3.3V and GND with equal values for resistors Rref1 and Rref2. The actual value you choose doesn’t matter too much (I don’t think) but I’ve chosen a fairly high value of 22k to keep the current low.
 
+> Please note that input voltages outside of the -1V to 1V range can result in voltages at the RP2040 ADC pins that are higher than the maximum rating of 3.3V. This includes when Vin1 is floating. Hopefully our 100R current limiting resistor on the output will prevent damage to the RP2040 but if you don't want to take that risk the you'll need to add some form of overvoltage protection.
+
 ### Schematic
 
 ![Schematic](https://github.com/fhdm-dev/scoppy/raw/main/images/frontend2/schematic.png)
