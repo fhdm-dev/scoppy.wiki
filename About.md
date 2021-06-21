@@ -4,7 +4,7 @@ It is of course not intended to replace a proper desktop ‘scope or even a chea
 
 To remove the 0-3.3V limitation (and do whatever signal conditioning magic takes your fancy) you’ll need to add an analog front end. This can be as simple as a voltage divider or as complex as you want it to be. The Wiki contains some examples of simple (naive?) AFE designs and everyone is encouraged to share their front end designs and ideas with other Scoppiers. Just head to the [forum](https://github.com/fhdm-dev/scoppy/discussions).
 
-To enable the 2nd channel, a small in-purchase is required. The one-channel version of the app is completely free and all functionality is available without restriction.
+To enable the 2nd channel, a small in-app purchase is required. The one-channel version of the app is completely free and all functionality is available without restriction.
 
 ### Why use Scoppy?
 
@@ -12,7 +12,7 @@ Given that there are plenty of microcontroller based Oscilloscope projects that 
 * Ease of installation. If you own a Pico then presumably you know how to copy a uf2 file to it and if you own an Android device then presumably you know how to install an app. That’s all that is required, no installing toolchains or dealing with obscure compiler errors. Scoppy can be up and running in a few minutes.   
 * Quality display/screen. If you own an Android device (even an old, obsolete, low-end device) then you already have a high resolution display. And of course the price is right - zero! Many of the DIY scope projects understandably use tiny and/or low resolution displays to minimize cost.   
 * User interface. Although not particularly pretty, the app should be easy to use and understand even for novices. It provides easy access to common settings such as vertical resolution, timebase and trigger level.   
-* More advanced triggering. The easiest way to capture sample data is to simply start the acquisition when the microcontroller is ready and then hope that the data contains an appropriate trigger point. Scoppy is different. It continuously samples the signal, storing the data in a circular buffer and only when a trigger point is found (or a timeout occurs in Auto mode) does it send the sample data to the display. This is why Scoppy is able to provide a Normal trigger mode.   
+* More advanced triggering. The easiest way for a microcontoller based 'scope to capture sample data is to simply start the acquisition when the microcontroller is ready and then hope that the data contains an appropriate trigger point. Scoppy is different. It continuously samples the signal, storing the data in a circular buffer and only when a trigger point is found (or a timeout occurs in Auto mode) does it send the sample data to the display. This is why Scoppy is able to provide a Normal trigger mode.   
 * Flexibility and learning. Scoppy doesn’t impose any limitations on the Analog Front end due to the ability to configure the voltage range(s) of each channel. What better way to learn about attenuation and amplification circuits than designing your own scope front end?   
 *  Documentation, Community and Support. The Scoppy wiki is being actively maintained and updated and there is a discussion forum around which I hope a community will develop.   
 * Last but definitely not least, price. Anyone with a Pico and compatible Android device can have a 500kS/s scope with high quality display and easy to use app for next to nothing.
