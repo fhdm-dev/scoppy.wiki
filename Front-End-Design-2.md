@@ -13,7 +13,7 @@ For this design we won’t be too precise when choosing the resistor values, let
 
 To generate the required Vref of 1.65V we can just use a voltage divider between 3.3V and GND with equal values for resistors Rref1 and Rref2. The actual value you choose doesn’t matter too much (I don’t think) but I’ve chosen a fairly high value of 22k to keep the current low.
 
-> Please note that input voltages outside of the -1V to 1V range can result in voltages at the RP2040 ADC pins that are higher than the maximum rating of 3.3V. This includes when Vin1 is floating. Hopefully our 100R current limiting resistor on the output will prevent damage to the RP2040 but if you don't want to take that risk the you'll need to add some form of overvoltage protection.
+> Please note that input voltages outside of the -1V to 1V range can result in voltages at the RP2040 ADC pins that are higher than the maximum rating of 3.3V.
 
 ### Schematic
 
@@ -24,6 +24,8 @@ To generate the required Vref of 1.65V we can just use a voltage divider between
 Assemble the circuit as per the schematic and breadboard image below.
 
 ![Breadboard](https://github.com/fhdm-dev/scoppy/raw/main/images/frontend2/bb.png)
+
+> Caution. When the LM358 non-inverting input is floating the output might be a higher voltage than the maximum recommended voltage of the ADC pins (VIODD+300mV according to the Pico datasheet). To prevent possible damage to the Pico you might want to only connect the ADC pin to the front end once your signal source is connected to Vin. Having said that, I've applied voltages of over 4V to the ADC pins without any apparent damage to the Pico (with a 100R current limiting resistor in series). Future designs will add over-voltage protection so that you won't have to worry about this.
 
 ### Calibration
 
