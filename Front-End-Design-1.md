@@ -40,6 +40,8 @@ Assemble the circuit as per the schematic and breadboard image below. The fuse s
 
 ![Assembled on Breadboard](https://github.com/fhdm-dev/scoppy/raw/main/images/frontend1/bb2.png)
 
+> Caution. When the LM358 non-inverting input is floating the output might be a higher voltage than the maximum recommended voltage of the ADC pins (VIODD+300mV according to the Pico datasheet). To prevent possible damage to the Pico you might want to only connect the ADC pin to the front end once your signal source is connected to Vin. Having said that, I've applied voltages of over 4V to the ADC pins without any apparent damage to the Pico (with a 100R current limiting resistor in series). Future designs will add over-voltage protection so that you won't have to worry about this.  
+
 Now we’re ready to power on the Pico. Plug your OTG (on-the-go) cable/adapter into your Android device. Connect the other end to the Pico using a standard USB cable (USB-A to USB Micro). The LED on the Pico should light up and then start blinking about once per second.
 
 ### Configure the voltage range in the Scoppy app
