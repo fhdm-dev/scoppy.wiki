@@ -13,4 +13,7 @@ Single-channel, single voltage-range (sensitivity) of less than 3.3V
 Cost: less than $2
 
 Design 3   
-Single-channel, multiple voltage ranges. This design will be published soon!
+Single-channel with over-voltage and under-voltage protection. This design will be published soon!
+
+Design 4   
+Single-channel, multiple voltage ranges and over-voltage protection. This design will be published soon!
