@@ -9,4 +9,3 @@
     * [Design 2](https://github.com/fhdm-dev/scoppy/wiki/front-end-design-2)    
 * [Gallery](https://github.com/fhdm-dev/scoppy/wiki/Gallery)
 * [Gallery 2](https://github.com/fhdm-dev/scoppy/wiki/Gallery-2)
-* [About](https://github.com/fhdm-dev/scoppy/wiki/About)
