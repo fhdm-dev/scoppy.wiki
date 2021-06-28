@@ -19,6 +19,3 @@ Scoppy - Pico/Android Oscilloscope
 
 [Gallery 2](https://github.com/fhdm-dev/scoppy/wiki/Gallery-2)
 * More Photos of Scoppy
-
-[About](https://github.com/fhdm-dev/scoppy/wiki/About)   
-* About Scoppy
