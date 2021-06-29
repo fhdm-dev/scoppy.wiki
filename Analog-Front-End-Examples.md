@@ -12,8 +12,9 @@ Cost: less than $2
 Single-channel, single voltage-range (sensitivity) of less than 3.3V
 Cost: less than $2
 
-Design 3   
-Single-channel with over-voltage and under-voltage protection. This design will be published soon!
+[Design 3](https://github.com/fhdm-dev/scoppy/wiki/front-end-design-3)   
+Single-channel, single voltage range with over-voltage and under-voltage protection   
+Cost: less than $2
 
 Design 4   
 Single-channel, multiple voltage ranges and over-voltage protection. This design will be published soon!
