@@ -7,5 +7,6 @@
   * [Front-end designs](https://github.com/fhdm-dev/scoppy/wiki/Analog-Front-End-Examples)   
     * [Design 1](https://github.com/fhdm-dev/scoppy/wiki/front-end-design-1)    
     * [Design 2](https://github.com/fhdm-dev/scoppy/wiki/front-end-design-2)    
+    * [Design 3](https://github.com/fhdm-dev/scoppy/wiki/front-end-design-3)    
 * [Gallery](https://github.com/fhdm-dev/scoppy/wiki/Gallery)
 * [Gallery 2](https://github.com/fhdm-dev/scoppy/wiki/Gallery-2)
