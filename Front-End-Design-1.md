@@ -31,6 +31,8 @@ Note that we use 0.284 rather than 0.275 as the gain value as this will be close
 
 Using the above values for the voltage divider and Vref, an input voltage of -5.8V will become 0V at the non-inverting input of the op-amp and an input voltage of 5.8V will be 3.3V. This voltage range is exactly the range of the Pico ADC and so the op-amp can be wired up in a unity gain configuration.
 
+The above procedure for determining the resistor values should work for any voltage range with a magnitude of more than 3.3V. For anything smaller than that we'll need to modify the design so that the incoming signal is amplified.
+
 A current limiting resistor is added to the output of the op-amp to protect the Pico in case the op-amp output goes above 3.3V (in which case current will leak through the ESD diodes of the Pico). This shouldn’t happen if we keep our input voltage below 5.8V.
 
 The 2nd of the LM358 op-amps will be used to help generate Vref. A resistor divider from 3.3V to GND is used to create a voltage as close as possible to our desired Vref of 2.38V. Note: If Vref isn’t exactly 2.38V it doesn't really matter, it just means that the input voltage range won’t be centred around 0. For this design we’ll use 22k for Rvref1 and 56k for Rvref2. A capacitor from the Vref input of the op-amp to GND will help reduce noise on the output.
@@ -50,7 +52,8 @@ Now connect the two Vin inputs of the frontend to a voltage source somewhere bet
 
 ![Changing the voltage range setting](https://github.com/fhdm-dev/scoppy/raw/main/images/frontend1/voltage-range.png)
 
-The above procedure for determining the resistor values should work for any voltage range with a magnitude of more than 3.3V. For anything smaller than that we'll need to modify the design so that the incoming signal is amplified.
+For more accurate calibration of the voltage ranges see [here](https://github.com/fhdm-dev/scoppy/wiki/Vertical-Calibration).
+
 
 
 
