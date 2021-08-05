@@ -25,10 +25,13 @@ Test signal connected to GPIO 26. Horizontal time/div needs adjusting.
 
 
 ### 3. Connect a real signal source
-
+#### Oscilloscope mode
 You are now ready to measure signals between 0V and 3.3V from a real signal source. Of course the signal voltage should be within the allowed range of the ADC pins of the RP2040. See section 5.2.3 of the RP2040 Datasheet for more information.
 
 If the test signal from step 2 (above) is still connected to GPIO 26 or 27 then disconnect it. Attach the positive terminal of your signal source to GPIO 26 and the other to ground. To display a signal on Channel 2 use GPIO 27.
+
+#### Logic analyzer mode
+To use Scoppy as a logic analyzer tap the Menu button and then the Mode button. Select Logic Analyzer. The logic analyzer inputs are GPIOs 6 to 13 (0V to 3.3V).
 
 ## Using the app
 See [Using the App](https://github.com/fhdm-dev/scoppy/wiki/Using-the-App)
