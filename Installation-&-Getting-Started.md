@@ -3,7 +3,7 @@
 Install the [Scoppy Android app](https://play.google.com/store/apps/details?id=xyz.fhdm.scoppy) from the Play Store.
 
 ### 2. Install the Firmware
-Push and hold the BOOTSEL button on the Pico, then connect it to your computer using a micro USB cable. Release BOOTSEL once the drive RPI-RP2 appears on your computer. Download and copy the [pico-scoppy-v3.uf2](https://scoppy.fhdm.xyz/downloads/scoppy-pico-v3.uf2) file onto your Pico
+Push and hold the BOOTSEL button on the Pico, then connect it to your computer using a micro USB cable. Release BOOTSEL once the drive RPI-RP2 appears on your computer. Download and copy the [pico-scoppy-v4.uf2](https://scoppy.fhdm.xyz/downloads/scoppy-pico-v4.uf2) file onto your Pico
 
 The onboard LED should start blinking.
 
