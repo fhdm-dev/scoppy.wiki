@@ -5,16 +5,17 @@ This page lists some examples of analog front end designs that you might find us
 For each design an indicative cost of the components is given. This doesn't include the cost of the Pico, Android device, prototyping supplies or shipping costs. Prices are based on the prevailing prices at Digikey and Mouser
 
 [Design 1](https://github.com/fhdm-dev/scoppy/wiki/front-end-design-1)  
-Single-channel, single voltage-range (sensitivity) of more than 3.3V
+Single-channel, single voltage-range (sensitivity) of more than 3.3V    
 Cost: less than $2
 
 [Design 2](https://github.com/fhdm-dev/scoppy/wiki/front-end-design-2)  
-Single-channel, single voltage-range (sensitivity) of less than 3.3V
+Single-channel, single voltage-range (sensitivity) of less than 3.3V     
 Cost: less than $2
 
 [Design 3](https://github.com/fhdm-dev/scoppy/wiki/front-end-design-3)   
 Single-channel, single voltage range with over-voltage and under-voltage protection   
 Cost: less than $2
 
-Design 4   
-Single-channel, multiple voltage ranges and over-voltage protection. This design will be published soon!
+[Design 4](https://github.com/fhdm-dev/scoppy/wiki/front-end-design-4)   
+Single-channel, multiple voltage ranges and over-voltage protection    
+Cost: less than $4
