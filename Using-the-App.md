@@ -73,6 +73,8 @@ Indicated if the scope is in Run mode, Stopped or performing a single capture.
 
 **Grid Lines and Waveform Traces**   
 The width of these can be configured via Settings (Tap the Menu button to get to Settings).
+    
+**[Cursors](https://github.com/fhdm-dev/scoppy/wiki/Cursors)**
 
 
 
