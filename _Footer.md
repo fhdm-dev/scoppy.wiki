@@ -1,1 +1,1 @@
-This document is valid for the latest version of the app (v1.012) and firmware (v5)
+This document is valid for the latest version of the app (v1.013) and firmware (v6)
